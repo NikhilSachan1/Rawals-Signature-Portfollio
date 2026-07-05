@@ -82,15 +82,21 @@
           { "@type": "ListItem", "position": 1, "name": "Chilli Powder" },
           { "@type": "ListItem", "position": 2, "name": "Turmeric Powder" },
           { "@type": "ListItem", "position": 3, "name": "Coriander Powder" },
-          { "@type": "ListItem", "position": 4, "name": "Marwadi Lahsun Chutney" },
-          { "@type": "ListItem", "position": 5, "name": "Mirchi Chutney" },
-          { "@type": "ListItem", "position": 6, "name": "Aam Chutney" },
-          { "@type": "ListItem", "position": 7, "name": "Makhana" },
-          { "@type": "ListItem", "position": 8, "name": "Almonds" },
-          { "@type": "ListItem", "position": 9, "name": "Cashews" },
-          { "@type": "ListItem", "position": 10, "name": "Banana Chips" },
-          { "@type": "ListItem", "position": 11, "name": "Potato Chips" },
-          { "@type": "ListItem", "position": 12, "name": "Namkeen Mix" }
+          { "@type": "ListItem", "position": 4, "name": "Jeera Powder" },
+          { "@type": "ListItem", "position": 5, "name": "Kali Mirch Powder" },
+          { "@type": "ListItem", "position": 6, "name": "Long (Cloves)" },
+          { "@type": "ListItem", "position": 7, "name": "Pink Salt" },
+          { "@type": "ListItem", "position": 8, "name": "Pisa Garam Masala" },
+          { "@type": "ListItem", "position": 9, "name": "Khada Garam Masala" },
+          { "@type": "ListItem", "position": 10, "name": "Marwadi Lahsun Chutney" },
+          { "@type": "ListItem", "position": 11, "name": "Mirchi Chutney" },
+          { "@type": "ListItem", "position": 12, "name": "Aam Chutney" },
+          { "@type": "ListItem", "position": 13, "name": "Makhana" },
+          { "@type": "ListItem", "position": 14, "name": "Almonds" },
+          { "@type": "ListItem", "position": 15, "name": "Cashews" },
+          { "@type": "ListItem", "position": 16, "name": "Banana Chips" },
+          { "@type": "ListItem", "position": 17, "name": "Potato Chips" },
+          { "@type": "ListItem", "position": 18, "name": "Namkeen Mix" }
         ]
       }
     ]
@@ -146,7 +152,7 @@
       </div>
 
       <div class="product-filters reveal">
-        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn active" data-filter="bestseller">Best Seller</button>
         <button class="filter-btn" data-filter="spice">Spices</button>
         <button class="filter-btn" data-filter="chutney">Chutney</button>
         <button class="filter-btn" data-filter="snack">Snacks</button>
@@ -155,7 +161,7 @@
 
       <div class="product-grid">
 
-        <article class="product-card reveal" data-category="spice">
+        <article class="product-card reveal" data-category="spice" data-bestseller="true">
           <div class="product-card__media">
             <img src="assets/chilli.jpeg" alt="F2Y organic red chilli powder pack" loading="lazy" width="800" height="600">
             <span class="product-card__cat">Spices</span>
@@ -164,12 +170,11 @@
             <h3>Chilli Powder</h3>
             <p>Bold, vibrant red powder for rich colour and heat in every dish.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid variant-grid--4">
-                <div class="variant-item"><span class="variant-item__size">100g</span><span class="variant-item__price">₹49</span></div>
-                <div class="variant-item"><span class="variant-item__size">200g</span><span class="variant-item__price">₹89</span></div>
-                <div class="variant-item"><span class="variant-item__size">500g</span><span class="variant-item__price">₹199</span></div>
-                <div class="variant-item"><span class="variant-item__size">1 kg</span><span class="variant-item__price">₹359</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -178,7 +183,7 @@
           </div>
         </article>
 
-        <article class="product-card reveal" data-category="spice">
+        <article class="product-card reveal" data-category="spice" data-bestseller="true">
           <div class="product-card__media">
             <img src="assets/tumeric.jpeg" alt="F2Y organic turmeric haldi powder pack" loading="lazy" width="800" height="600">
             <span class="product-card__cat">Spices</span>
@@ -187,12 +192,11 @@
             <h3>Turmeric Powder</h3>
             <p>Golden haldi with earthy aroma — pure, vibrant and naturally rich.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid variant-grid--4">
-                <div class="variant-item"><span class="variant-item__size">100g</span><span class="variant-item__price">₹55</span></div>
-                <div class="variant-item"><span class="variant-item__size">200g</span><span class="variant-item__price">₹99</span></div>
-                <div class="variant-item"><span class="variant-item__size">500g</span><span class="variant-item__price">₹219</span></div>
-                <div class="variant-item"><span class="variant-item__size">1 kg</span><span class="variant-item__price">₹399</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -201,7 +205,7 @@
           </div>
         </article>
 
-        <article class="product-card reveal" data-category="spice">
+        <article class="product-card reveal" data-category="spice" data-bestseller="true">
           <div class="product-card__media">
             <img src="assets/coriander.jpeg" alt="F2Y organic coriander dhania powder pack" loading="lazy" width="800" height="600">
             <span class="product-card__cat">Spices</span>
@@ -210,16 +214,147 @@
             <h3>Coriander Powder</h3>
             <p>Freshly ground dhania with warm, citrusy flavour for everyday cooking.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid variant-grid--4">
-                <div class="variant-item"><span class="variant-item__size">100g</span><span class="variant-item__price">₹45</span></div>
-                <div class="variant-item"><span class="variant-item__size">200g</span><span class="variant-item__price">₹79</span></div>
-                <div class="variant-item"><span class="variant-item__size">500g</span><span class="variant-item__price">₹179</span></div>
-                <div class="variant-item"><span class="variant-item__size">1 kg</span><span class="variant-item__price">₹329</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
               <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Coriander%20Powder" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="spice">
+          <div class="product-card__media">
+            <img src="assets/jira.PNG" alt="F2Y organic jeera cumin powder pack" loading="lazy" width="800" height="600">
+            <span class="product-card__cat">Spices</span>
+          </div>
+          <div class="product-card__body product-card__body--spice">
+            <h3>Jeera Powder</h3>
+            <p>Earthy, warm jeera — essential for tadka and everyday Indian cooking.</p>
+            <div class="variant-block">
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
+              </div>
+            </div>
+            <div class="product-card__footer">
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Jeera%20Powder" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="spice">
+          <div class="product-card__media">
+            <img src="assets/kali-mirchi.PNG" alt="F2Y kali mirch black pepper powder pack" loading="lazy" width="800" height="600">
+            <span class="product-card__cat">Spices</span>
+          </div>
+          <div class="product-card__body product-card__body--spice">
+            <h3>Kali Mirch Powder</h3>
+            <p>Bold, aromatic black pepper — freshly ground for sharp, peppery flavour.</p>
+            <div class="variant-block">
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
+              </div>
+            </div>
+            <div class="product-card__footer">
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Kali%20Mirch%20Powder" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="spice">
+          <div class="product-card__media">
+            <img src="assets/long.PNG" alt="F2Y whole long lavang cloves pack" loading="lazy" width="800" height="600">
+            <span class="product-card__cat">Spices</span>
+          </div>
+          <div class="product-card__body product-card__body--spice">
+            <h3>Long (Cloves)</h3>
+            <p>Whole lavang with rich aroma — perfect for biryanis, masalas and chai.</p>
+            <div class="variant-block">
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
+              </div>
+            </div>
+            <div class="product-card__footer">
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Long%20(Cloves)" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="spice" data-bestseller="true">
+          <div class="product-card__media">
+            <img src="assets/pink-salt.PNG" alt="F2Y Himalayan pink salt pack" loading="lazy" width="800" height="600">
+            <span class="product-card__cat">Spices</span>
+          </div>
+          <div class="product-card__body product-card__body--spice">
+            <h3>Pink Salt</h3>
+            <p>Himalayan pink salt — mineral-rich, naturally pure and unrefined.</p>
+            <div class="variant-block">
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
+              </div>
+            </div>
+            <div class="product-card__footer">
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Pink%20Salt" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="spice">
+          <div class="product-card__media">
+            <img src="assets/pisa-garam-masala.PNG" alt="F2Y pisa garam masala powder pack" loading="lazy" width="800" height="600">
+            <span class="product-card__cat">Spices</span>
+          </div>
+          <div class="product-card__body product-card__body--spice">
+            <h3>Pisa Garam Masala</h3>
+            <p>Finely ground garam masala blend — warm, fragrant and ready to use.</p>
+            <div class="variant-block">
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
+              </div>
+            </div>
+            <div class="product-card__footer">
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Pisa%20Garam%20Masala" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="spice">
+          <div class="product-card__media">
+            <img src="assets/khada-garam-masala.PNG" alt="F2Y khada garam masala whole spice mix pack" loading="lazy" width="800" height="600">
+            <span class="product-card__cat">Spices</span>
+          </div>
+          <div class="product-card__body product-card__body--spice">
+            <h3>Khada Garam Masala</h3>
+            <p>Whole spice garam masala mix — authentic khada blend for slow cooking.</p>
+            <div class="variant-block">
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
+                <span class="variant-pill">500g</span>
+              </div>
+            </div>
+            <div class="product-card__footer">
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Khada%20Garam%20Masala" target="_blank" rel="noopener">Order on WhatsApp</a>
             </div>
           </div>
         </article>
@@ -233,10 +368,10 @@
             <h3>Mirchi Chutney</h3>
             <p>Fresh green chillies and spices. Spicy and memorable taste.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">200g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">400g</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">100g</span>
+                <span class="variant-pill variant-pill--muted">200g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -254,10 +389,10 @@
             <h3>Aam Chutney</h3>
             <p>Tangy-sweet raw mango chutney. A summer favourite.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">200g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">400g</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">100g</span>
+                <span class="variant-pill variant-pill--muted">200g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -266,24 +401,23 @@
           </div>
         </article>
 
-        <article class="product-card product-card--oos reveal" data-category="chutney">
+        <article class="product-card reveal" data-category="chutney" data-bestseller="true">
           <div class="product-card__media">
-            <img src="assets/file_00000000772072099820c9ec5e3f833f(2).png" alt="F2Y Marwadi Lahsun garlic chutney pack" loading="lazy" width="800" height="600">
-            <span class="oos-badge">Out of Stock</span>
+            <img src="assets/lahsun chutney.PNG" alt="F2Y Marwadi Lahsun garlic chutney pack" loading="lazy" width="800" height="600">
             <span class="product-card__cat">Chutney</span>
           </div>
           <div class="product-card__body product-card__body--chutney">
             <h3>Marwadi Lahsun Chutney</h3>
             <p>Rajasthani specialty — bold garlic flavour. Perfect with paratha, dal bati & snacks.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">200g</span><span class="variant-item__price">₹99</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">400g</span><span class="variant-item__price">₹189</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill">100g</span>
+                <span class="variant-pill">200g</span>
               </div>
             </div>
             <div class="product-card__footer">
-              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20notify%20me%20when%20Marwadi%20Lahsun%20Chutney%20is%20back%20in%20stock" target="_blank" rel="noopener">Notify Me</a>
+              <a class="product-order" href="https://wa.me/919232084970?text=Hi%2C%20I%20want%20to%20order%20Marwadi%20Lahsun%20Chutney" target="_blank" rel="noopener">Order on WhatsApp</a>
             </div>
           </div>
         </article>
@@ -297,11 +431,11 @@
             <h3>Makhana</h3>
             <p>Roasted fox nuts — lightly seasoned, high protein, guilt-free snacking.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid variant-grid--3">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">60g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">100g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">250g</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">60g</span>
+                <span class="variant-pill variant-pill--muted">100g</span>
+                <span class="variant-pill variant-pill--muted">250g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -319,11 +453,10 @@
             <h3>Almonds</h3>
             <p>Premium quality badam — crunchy, nutritious and perfect for everyday snacking.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid variant-grid--3">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">250g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">500g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">1 kg</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">250g</span>
+                <span class="variant-pill variant-pill--muted">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -341,11 +474,10 @@
             <h3>Cashews</h3>
             <p>Whole kaju — rich, creamy and handpicked for superior taste and freshness.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid variant-grid--3">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">250g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">500g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">1 kg</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">250g</span>
+                <span class="variant-pill variant-pill--muted">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -363,10 +495,10 @@
             <h3>Banana Chips</h3>
             <p>Crispy golden slices — lightly salted or masala. Perfect tea-time crunch.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">250g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">500g</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">250g</span>
+                <span class="variant-pill variant-pill--muted">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -384,10 +516,10 @@
             <h3>Potato Chips</h3>
             <p>Thin, golden chips — classic salted and masala flavours.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">250g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">500g</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">250g</span>
+                <span class="variant-pill variant-pill--muted">500g</span>
               </div>
             </div>
             <div class="product-card__footer">
@@ -405,10 +537,10 @@
             <h3>Namkeen Mix</h3>
             <p>Crunchy savoury blend — peanuts, sev & spices. Perfect chai-time snack.</p>
             <div class="variant-block">
-              <p class="variant-label">Pack sizes</p>
-              <div class="variant-grid">
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">250g</span><span class="variant-item__price">Soon</span></div>
-                <div class="variant-item variant-item--muted"><span class="variant-item__size">500g</span><span class="variant-item__price">Soon</span></div>
+              <p class="variant-label">Available sizes</p>
+              <div class="variant-pills">
+                <span class="variant-pill variant-pill--muted">250g</span>
+                <span class="variant-pill variant-pill--muted">500g</span>
               </div>
             </div>
             <div class="product-card__footer">

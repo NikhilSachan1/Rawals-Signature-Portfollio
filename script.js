@@ -64,8 +64,8 @@
   const applyProductFilter = (filter) => {
     productCards.forEach((card) => {
       const cat = card.dataset.category;
-      const isSoon = card.classList.contains('product-card--soon');
-      const hide = filter === 'all' ? isSoon : cat !== filter;
+      const isBestseller = card.dataset.bestseller === 'true';
+      const hide = filter === 'bestseller' ? !isBestseller : cat !== filter;
       card.classList.toggle('is-hidden', hide);
     });
   };
