@@ -1,48 +1,26 @@
 /* The header is transparent and lies over the hero. */
 :host { display: block; margin-top: calc(-1 * var(--header-h)); }
-section { --c: #b3151c; --d: #4a0509; position: relative; height: max(100svh, 660px); max-height: 1000px; overflow: clip; background: var(--c); color: #fff6e6; transition: background-color 1s; }
+section { --c: #b3151c; --d: #4a0509; --word: min(17vw, 340px); --bowl: min(38vw, 100svh - var(--header-h) - 64px, 760px); position: relative; height: max(100svh, 400px); max-height: 1000px; overflow: clip; background: var(--c); color: #fff6e6; transition: background-color 1s; }
 .turmeric { --c: #d98200; --d: #7a3a00; }
 .coriander { --c: #75802a; --d: #333a0c; }
 .garlic-chutney { --c: #7c1016; --d: #2d0407; }
 section::before { content: ''; position: absolute; inset: 0; z-index: 1; background: radial-gradient(circle at 50% 50%, transparent 20%, var(--d) 100%); opacity: .75; }
 
-.slide { position: absolute; inset: 0; }
+/* The name and the whole bowl stand side by side, centred below the header. */
+.slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 4vw; padding-top: var(--header-h); }
 .texture { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; filter: grayscale(1) contrast(1.2); opacity: 0; transition: opacity 1s; }
 .active .texture { opacity: .5; }
-.word { position: absolute; z-index: 2; inset: 11% 0 auto; font: 400 min(30vw, 50svh)/1.1 var(--display); text-align: center; text-transform: uppercase; opacity: 0; transform: translateY(60px); transition: opacity .6s var(--ease), transform .8s var(--ease); }
+.word { position: relative; z-index: 2; margin: 0; font: 400 var(--word)/1.1 var(--display); text-align: center; text-transform: uppercase; opacity: 0; transform: translateY(60px); transition: opacity .6s var(--ease), transform .8s var(--ease); }
 .active .word { opacity: 1; transform: none; }
-/* Bowl seen from above. It rolls in and runs past the bottom edge. */
-.bowl { position: absolute; z-index: 3; left: 0; right: 0; bottom: -13%; width: min(41vw, 76svh, 760px); height: auto; margin-inline: auto; border-radius: 50%; box-shadow: 0 0 70px 12px rgb(20 0 0 / .5); opacity: 0; transform: translateY(35%) rotate(-70deg); transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
+/* Bowl seen from above. It rolls in. */
+.bowl { position: relative; z-index: 3; flex: none; width: var(--bowl); height: var(--bowl); border-radius: 50%; box-shadow: 0 0 40px rgb(20 0 0 / .45); opacity: 0; transform: translateY(35%) rotate(-70deg); transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
 .active .bowl { opacity: 1; transform: none; }
 
-.copy { position: absolute; z-index: 4; left: 44px; bottom: 46px; width: min(370px, 28vw); }
-h1 { margin-bottom: 12px; font-size: clamp(1.9rem, 2.9vw, 2.75rem); color: inherit; }
-.copy p { min-height: 5.1em; margin-bottom: 20px; line-height: 1.5; }
-.actions { display: flex; flex-wrap: wrap; gap: 10px; }
-.btn { padding-inline: 22px; }
+/* For search engines and screen readers only. */
+h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
-.pick { position: absolute; z-index: 4; right: 44px; bottom: 46px; display: grid; width: min(250px, 22vw); }
-.pick button { padding: 0; border: 0; background: none; color: inherit; font-family: inherit; cursor: pointer; }
-.pick button:not(.pause) { padding: 13px 0; border-bottom: 2px solid rgb(255 246 230 / .35); font-size: 1.1875rem; font-weight: 600; text-align: left; transition: border-color .4s; }
-.pick button:hover { border-color: #fff6e6; }
-.pick button.active { border-color: var(--gold); }
-.pause { display: grid; place-items: center; justify-self: start; width: 44px; height: 44px; margin: 8px 0 -12px -14px; }
-
-@media (max-width: 1240px) { .bowl { width: min(34vw, 76svh); bottom: 5%; } }
-@media (max-width: 860px) {
-  section { height: max(100svh, 700px); max-height: 860px; }
-  .word { inset: 12% 0 auto; font-size: 34vw; }
-  .bowl { top: 23%; bottom: auto; width: min(88vw, 46svh); }
-  section::after { content: ''; position: absolute; inset: 45% 0 0; z-index: 3; background: linear-gradient(transparent, var(--d) 34%); transition: background 1s; }
-  .copy { left: 20px; right: 20px; bottom: 86px; width: auto; }
-  h1 { max-width: 340px; font-size: 1.9rem; }
-  .copy p { min-height: 4.5em; margin-bottom: 14px; font-size: 1.0625rem; }
-  .pick { left: 20px; right: 92px; bottom: 16px; width: auto; grid-template-columns: repeat(4, 1fr) 44px; align-items: center; gap: 8px; }
-  .pick button:not(.pause) { height: 44px; padding: 0; }
-  .pick span { position: absolute; opacity: 0; }
-  .pick button:not(.pause) { position: relative; border: 0; }
-  .pick button:not(.pause)::before { content: ''; position: absolute; inset: 20px 0 auto; height: 4px; border-radius: 4px; background: rgb(255 246 230 / .4); }
-  .pick button.active:not(.pause)::before { background: var(--gold); }
-  .pause { margin: 0; }
+/* Upright screens: the name above, the whole bowl below. */
+@media (max-width: 860px) and (orientation: portrait) {
+  section { --word: 33vw; --bowl: min(84vw, 62svh); height: calc(var(--header-h) + var(--word) * 1.1 + var(--bowl) + 64px); max-height: none; }
+  .slide { flex-direction: column; justify-content: flex-start; gap: 12px; padding-top: calc(var(--header-h) + 12px); }
 }
-@media (max-height: 760px) and (min-width: 861px) { .word { font-size: min(30vw, 43svh); } }

@@ -5,6 +5,7 @@
   (touchstart)="touchStart($event)"
   (touchend)="touchEnd($event)"
 >
+  <h1>Bulk red chilli supplier from Indore</h1>
   @for (slide of slides; track slide.id; let i = $index) {
     <div class="slide" [class.active]="i === current()" [attr.aria-hidden]="i !== current()">
       @if (i === 0 || ready()) {
@@ -16,24 +17,4 @@
       }
     </div>
   }
-
-  <div class="copy">
-    <h1>Bulk red chilli supplier from Indore</h1>
-    <p>{{ slides[current()].summary }}</p>
-    <div class="actions">
-      <a class="btn btn--gold" routerLink="/contact">Request a quote</a>
-      <button class="btn btn--ghost" type="button" (click)="scroller.go('products')">View products</button>
-    </div>
-  </div>
-
-  <div class="pick">
-    @for (slide of slides; track slide.id; let i = $index) {
-      <button type="button" [class.active]="i === current()" [attr.aria-label]="'Show ' + slide.name" [attr.aria-current]="i === current()" (click)="go(i)">
-        <span>{{ slide.name }}</span>
-      </button>
-    }
-    <button class="pause" type="button" [attr.aria-label]="stopped() ? 'Play slides' : 'Pause slides'" (click)="stopped.set(!stopped())">
-      <app-icon [name]="stopped() ? 'play' : 'pause'" />
-    </button>
-  </div>
 </section>
