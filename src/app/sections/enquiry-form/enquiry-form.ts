@@ -16,7 +16,7 @@ export class EnquiryForm {
   /** Product to preselect, from /contact?product=turmeric. Unknown or missing means red chilli. */
   readonly product = input<string>();
 
-  protected readonly products = PRODUCTS;
+  protected readonly products = PRODUCTS.filter((product) => !product.comingSoon);
   protected readonly selected = signal<ReadonlySet<ProductId>>(new Set<ProductId>(['red-chilli']));
   protected readonly submitted = signal(false);
 
@@ -31,7 +31,7 @@ export class EnquiryForm {
 
   constructor() {
     effect(() => {
-      const match = PRODUCTS.find((product) => product.id === this.product());
+      const match = this.products.find((product) => product.id === this.product());
       this.selected.set(new Set<ProductId>([match?.id ?? 'red-chilli']));
     });
   }
@@ -57,7 +57,7 @@ export class EnquiryForm {
     }
 
     const { name, business, city, quantity, unit, note } = this.form.getRawValue();
-    const products = PRODUCTS.filter((product) => this.selected().has(product.id)).map((product) => product.name);
+    const products = this.products.filter((product) => this.selected().has(product.id)).map((product) => product.name);
     const lines = [
       'Hello F2Y, I would like a bulk quote.',
       '',

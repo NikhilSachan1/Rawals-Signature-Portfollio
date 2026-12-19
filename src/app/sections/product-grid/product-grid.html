@@ -1,7 +1,6 @@
 <section class="section">
   <div class="container">
     <h2>Our Products</h2>
-    <p class="intro">Wholesale supply, bulk orders only. Tell us the quantity you need and we will send you our wholesale rate.</p>
 
     <ul>
       @for (product of products; track product.id) {
@@ -10,7 +9,11 @@
           <h3>{{ product.name }}</h3>
           <p class="summary">{{ product.summary }}</p>
           <p class="supply">{{ product.forms }}</p>
-          <a class="btn" routerLink="/contact" [queryParams]="{ product: product.id }" [attr.aria-label]="'Get a quote for ' + product.name">Get a quote</a>
+          @if (product.comingSoon) {
+            <p class="soon">Coming soon</p>
+          } @else {
+            <a class="btn" routerLink="/contact" [queryParams]="{ product: product.id }" [attr.aria-label]="'Get a quote for ' + product.name">Get a quote</a>
+          }
         </li>
       }
     </ul>

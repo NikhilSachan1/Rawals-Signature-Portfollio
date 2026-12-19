@@ -5,7 +5,7 @@
   (touchstart)="touchStart($event)"
   (touchend)="touchEnd($event)"
 >
-  <h1>Bulk red chilli supplier from Indore</h1>
+  <h1>F2Y Spices: bulk supplier of red chilli, turmeric and coriander in Indore</h1>
   @for (slide of slides; track slide.id; let i = $index) {
     <div class="slide" [class.active]="i === current()" [attr.aria-hidden]="i !== current()">
       @if (i === 0 || ready()) {
