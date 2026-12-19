@@ -2,7 +2,7 @@
 <main #main tabindex="-1" style="outline: none">
   <router-outlet />
 </main>
-@if (showWhatsapp()) {
-  <app-whatsapp-button />
+@if (showButtons()) {
+  <app-floating-buttons />
 }
 <app-footer />
