@@ -8,7 +8,6 @@
         <li [class]="product.id">
           <img [src]="'images/' + product.bowl + '.webp'" [alt]="product.bowlAlt" width="900" height="900" loading="lazy" />
           <h3>{{ product.name }}</h3>
-          <p class="local">{{ product.localName }}</p>
           <p class="summary">{{ product.summary }}</p>
           <p class="supply">{{ product.forms }}<br />{{ product.packing }}</p>
           <a class="btn" routerLink="/contact" [queryParams]="{ product: product.id }" [attr.aria-label]="'Get a quote for ' + product.name">Get a quote</a>

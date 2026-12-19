@@ -1,6 +1,6 @@
 # F2Y Spices website
 
-Bulk supply website for F2Y Spices (red chilli, turmeric, coriander, garlic chutney). Built with Angular 21 and prerendered to static HTML.
+Bulk supply website for F2Y Spices (red chilli, turmeric, coriander, lahsun chutney). Built with Angular 21 and prerendered to static HTML.
 
 ```bash
 npm install

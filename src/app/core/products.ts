@@ -4,7 +4,6 @@ export interface Product {
   /** Also used in the quote link: /contact?product=<id> */
   id: ProductId;
   name: string;
-  localName: string;
   summary: string;
   forms: string;
   packing: string;
@@ -19,8 +18,7 @@ const SACKS = '25 kg or 50 kg sacks, or custom';
 export const PRODUCTS: readonly Product[] = [
   {
     id: 'red-chilli',
-    name: 'Red Chilli',
-    localName: 'Lal Mirchi',
+    name: 'Premium Red Chilli',
     summary: 'Our main product. Sun-dried, cleaned and sorted by colour and heat, for rich colour and bold flavour.',
     forms: 'Whole, powder',
     packing: SACKS,
@@ -30,8 +28,7 @@ export const PRODUCTS: readonly Product[] = [
   {
     id: 'turmeric',
     name: 'Turmeric',
-    localName: 'Haldi',
-    summary: 'Golden haldi with a warm, earthy aroma.',
+    summary: 'Golden turmeric with a warm, earthy aroma.',
     forms: 'Whole fingers, powder',
     packing: SACKS,
     bowl: 'bowl-turmeric',
@@ -40,8 +37,7 @@ export const PRODUCTS: readonly Product[] = [
   {
     id: 'coriander',
     name: 'Coriander',
-    localName: 'Dhania',
-    summary: 'Clean, sieved dhania with a fresh, citrusy aroma.',
+    summary: 'Clean, sieved coriander with a fresh, citrusy aroma.',
     forms: 'Whole seed, powder',
     packing: SACKS,
     bowl: 'bowl-coriander',
@@ -49,8 +45,7 @@ export const PRODUCTS: readonly Product[] = [
   },
   {
     id: 'garlic-chutney',
-    name: 'Garlic Chutney',
-    localName: 'Lahsun Chutney',
+    name: 'Lahsun Chutney',
     summary: 'A Rajasthani speciality with bold garlic flavour.',
     forms: 'Ready to serve',
     packing: 'Agreed with you for each order',
