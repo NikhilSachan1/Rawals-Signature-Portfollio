@@ -1,18 +1,17 @@
 import { Component } from '@angular/core';
 import { Icon, IconName } from '../../shared/icon/icon';
-import { Photo } from '../../shared/photo/photo';
 
 @Component({
   selector: 'app-why-choose',
-  imports: [Icon, Photo],
+  imports: [Icon],
   templateUrl: './why-choose.html',
   styleUrl: './why-choose.css',
 })
 export class WhyChoose {
   protected readonly reasons: { icon: IconName; title: string; text: string }[] = [
-    { icon: 'leaf', title: 'Direct from Farm', text: 'We buy from farmers ourselves, with no middlemen, for maximum freshness.' },
-    { icon: 'check', title: 'Farm Fresh Quality', text: 'Every lot is checked for colour, aroma and cleanliness before packing.' },
-    { icon: 'factory', title: 'Farm to Pack', text: 'From farm to hygienic processing, we oversee the entire journey.' },
-    { icon: 'truck', title: 'Straight to You', text: 'Fresh stock in 25 kg or 50 kg sacks, sent from Indore to your location.' },
+    { icon: 'check', title: 'Quality You Can Value', text: 'We focus on offering products selected with care and attention to quality at every stage.' },
+    { icon: 'rupee', title: 'Affordable Price', text: 'Enjoy value-driven pricing designed to meet the needs of individual customers and businesses.' },
+    { icon: 'chat', title: 'Customer-Focused Service', text: 'We believe in clear communication, convenient ordering and building lasting customer relationships.' },
+    { icon: 'pot', title: 'Real Taste. Authentic Flavour', text: 'Enjoy the familiar taste and aromatic richness that turn everyday meals into memorable experiences.' },
   ];
 }

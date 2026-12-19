@@ -1,18 +1,15 @@
 <section>
   <div class="container">
-    <app-photo name="chilli-sorting" alt="Worker sorting dried chillies in open jute sacks" position="center 70%" sizes="(max-width: 960px) 100vw, 540px" />
-    <div>
-      <h2>Why Choose F2Y</h2>
-      <p class="intro">Farm to pack, trust in every sack.</p>
-      <ul>
-        @for (reason of reasons; track reason.title) {
-          <li>
-            <app-icon [name]="reason.icon" />
-            <h3>{{ reason.title }}</h3>
-            <p>{{ reason.text }}</p>
-          </li>
-        }
-      </ul>
-    </div>
+    <h2>Why Choose F2Y</h2>
+    <p class="intro">Your Kitchen Deserves a Better Choice.</p>
+    <ul>
+      @for (reason of reasons; track reason.title) {
+        <li>
+          <app-icon [name]="reason.icon" />
+          <h3>{{ reason.title }}</h3>
+          <p>{{ reason.text }}</p>
+        </li>
+      }
+    </ul>
   </div>
 </section>
