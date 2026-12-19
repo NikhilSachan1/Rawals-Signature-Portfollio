@@ -1,30 +1,8 @@
-footer { background: #f8ead4; color: var(--ink); }
-
-.top { display: flex; align-items: center; justify-content: space-between; gap: 18px 36px; padding-block: 26px; }
-.brand { display: flex; align-items: center; gap: 16px; font: 400 1.375rem/1.15 var(--display); text-transform: uppercase; text-decoration: none; color: var(--brand); }
-.brand img { width: 72px; height: 64px; object-fit: contain; }
-ul { display: flex; flex-wrap: wrap; gap: 4px 30px; }
-li a, li button { display: inline-flex; align-items: center; min-height: 40px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; transition: color .2s; }
-li a:hover, li button:hover { color: var(--brand); text-decoration: underline; text-underline-offset: 6px; }
-.social { display: flex; gap: 8px; }
-.social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--brand); color: #fff; --icon: 20px; transition: background-color .25s, color .25s; }
-.social a:hover { background: var(--gold); color: var(--ink); }
-
-.bottom { border-top: 1px solid rgb(122 40 24 / .18); font-size: 1rem; color: var(--text); }
+footer { border-top: 1px solid var(--line); font-size: 1rem; color: var(--text); }
 /* The space on the right keeps the text clear of the WhatsApp button. */
-.bottom .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; min-height: 56px; padding-right: 64px; }
-.bottom a { font-weight: 600; color: var(--brand); text-underline-offset: 4px; }
+.container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; min-height: 68px; padding-right: 64px; }
+a { font-weight: 600; color: var(--brand); text-underline-offset: 4px; }
 
-@media (max-width: 1000px) {
-  .top { flex-wrap: wrap; }
-  nav { order: 3; width: 100%; }
-}
 @media (max-width: 860px) {
-  .bottom .container { flex-direction: column; align-items: flex-start; justify-content: center; padding-block: 16px 20px; }
-}
-@media (max-width: 420px) {
-  .brand { gap: 12px; font-size: 1.125rem; }
-  .brand span { max-width: 100px; }
-  .brand img { width: 60px; height: 53px; }
-  ul { column-gap: 24px; }
+  .container { flex-direction: column; align-items: flex-start; justify-content: center; padding-block: 18px 22px; }
 }

@@ -1,17 +1,16 @@
-/* Dark maroon stage with a soft glow behind the bowls. */
-section { background: radial-gradient(60% 55% at 50% 48%, #6d1015, transparent), #2c0508; color: #f0d9c6; text-align: center; }
-h2 { margin-bottom: 14px; font-size: clamp(2.9rem, 5.6vw, 5rem); color: var(--gold); }
+section { padding-top: clamp(20px, 2.5vw, 36px); text-align: center; }
+h2 { margin-bottom: 14px; font-size: clamp(2.9rem, 5.6vw, 5rem); color: var(--brand); }
 .intro { max-width: 600px; margin-inline: auto; font-size: 1.1875rem; }
 
 /* Four equal cards. --up is how far each bowl rises above its card. */
 ul { --up: 92px; display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--up) + 34px) 22px; margin-top: calc(var(--up) + 44px); }
-li { display: flex; flex-direction: column; align-items: center; padding: 0 22px 26px; border-radius: 24px; background: #430a0e; box-shadow: inset 0 0 0 1px rgb(244 179 44 / .38); transition: background-color .35s, color .35s; }
-img { width: min(236px, 100%); height: auto; margin: calc(-1 * var(--up)) 0 24px; border-radius: 50%; box-shadow: 0 20px 34px rgb(10 0 0 / .55); transition: transform .9s var(--ease); }
-h3 { font: 400 1.9rem/1.15 var(--display); text-transform: uppercase; color: #fff6e6; transition: color .35s; }
-.local { margin: 4px 0 10px; font-weight: 600; color: var(--gold); transition: color .35s; }
+li { display: flex; flex-direction: column; align-items: center; padding: 0 22px 26px; border-radius: 24px; background: #fff; box-shadow: inset 0 0 0 1px var(--line), 0 14px 34px rgb(74 12 16 / .07); transition: background-color .35s, color .35s; }
+img { width: min(236px, 100%); height: auto; margin: calc(-1 * var(--up)) 0 24px; border-radius: 50%; box-shadow: 0 16px 28px rgb(74 12 16 / .28); transition: transform .9s var(--ease); }
+h3 { font: 400 1.9rem/1.15 var(--display); text-transform: uppercase; color: var(--ink); transition: color .35s; }
+.local { margin: 4px 0 10px; font-weight: 600; color: var(--brand); transition: color .35s; }
 .summary { margin-bottom: 16px; font-size: 1.0625rem; line-height: 1.5; }
-.supply { width: 100%; margin: auto 0 18px; padding-top: 14px; border-top: 1px solid rgb(244 179 44 / .3); font-size: 1rem; font-weight: 600; line-height: 1.5; color: #fff6e6; transition: color .35s; }
-.btn { width: 100%; background: none; box-shadow: inset 0 0 0 1.5px var(--gold); color: var(--gold); }
+.supply { width: 100%; margin: auto 0 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 1rem; font-weight: 600; line-height: 1.5; color: var(--ink); transition: color .35s; }
+.btn { width: 100%; background: none; box-shadow: inset 0 0 0 1.5px var(--brand); color: var(--brand); }
 
 /* On hover each card takes the colour of its spice. */
 li { --hover: #b3151c; --on: #fff; --accent: #ffd166; --line-on: rgb(255 255 255 / .32); }

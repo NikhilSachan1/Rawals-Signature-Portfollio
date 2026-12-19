@@ -1,7 +1,7 @@
 import { Component, DestroyRef, afterNextRender, inject, signal } from '@angular/core';
 import { PRODUCTS, ProductId } from '../../core/products';
 
-const SLIDE_MS = 1000;
+const SLIDE_MS = 2000;
 const SWIPE_PX = 45;
 
 /** Big word behind the bowl and background photo of each slide. Colours are in the CSS. */
