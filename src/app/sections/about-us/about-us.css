@@ -1,8 +1,7 @@
-/* spice-line.svg is a drawn line of chilli, turmeric, coriander and chutney coloured grains. */
-section { padding-block: clamp(52px, 5.5vw, 84px) clamp(140px, 12.5vw, 200px); background: url('/images/spice-line.svg') center bottom 14px / max(100%, 1100px) auto no-repeat; }
-.container { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 28px clamp(40px, 6vw, 90px); }
+section { padding-block: clamp(52px, 5.5vw, 84px); }
+.container { display: grid; grid-template-columns: .75fr 1fr; align-items: center; gap: 28px clamp(40px, 6vw, 90px); }
 h2 { font-size: clamp(1.35rem, 1.9vw, 1.75rem); color: var(--ink); }
-.tagline { margin-top: 10px; font: 400 clamp(3.9rem, 8.6vw, 7.75rem)/1.04 var(--display); text-transform: uppercase; color: var(--brand); }
+.tagline { margin-top: 10px; font: 400 min(4vw, 3.6rem)/1.08 var(--display); white-space: nowrap; text-transform: uppercase; color: var(--brand); }
+.text { font-size: 1.1875rem; line-height: 1.6; }
 .text > p + p { margin-top: 14px; }
-.lead { font-size: clamp(1.4rem, 2vw, 1.75rem); font-weight: 600; line-height: 1.28; letter-spacing: -.015em; color: var(--ink); text-wrap: balance; }
-@media (max-width: 860px) { section { background-position: left bottom 14px; background-size: 820px auto; } .container { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 860px) { .container { grid-template-columns: minmax(0, 1fr); } .tagline { font-size: min(10.4vw, 3.5rem); } }
