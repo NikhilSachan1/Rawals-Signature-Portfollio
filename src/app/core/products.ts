@@ -6,13 +6,10 @@ export interface Product {
   name: string;
   summary: string;
   forms: string;
-  packing: string;
   /** Round bowl image in public/images. */
   bowl: string;
   bowlAlt: string;
 }
-
-const SACKS = '25 kg or 50 kg sacks, or custom';
 
 /** The first product is the main one and comes first. */
 export const PRODUCTS: readonly Product[] = [
@@ -21,7 +18,6 @@ export const PRODUCTS: readonly Product[] = [
     name: 'Premium Red Chilli',
     summary: 'Our main product. Sun-dried, cleaned and sorted by colour and heat, for rich colour and bold flavour.',
     forms: 'Whole, powder',
-    packing: SACKS,
     bowl: 'bowl-chilli-whole',
     bowlAlt: 'Bowl of whole dried red chillies',
   },
@@ -30,7 +26,6 @@ export const PRODUCTS: readonly Product[] = [
     name: 'Turmeric',
     summary: 'Golden turmeric with a warm, earthy aroma.',
     forms: 'Whole fingers, powder',
-    packing: SACKS,
     bowl: 'bowl-turmeric',
     bowlAlt: 'Bowl of turmeric powder',
   },
@@ -39,7 +34,6 @@ export const PRODUCTS: readonly Product[] = [
     name: 'Coriander',
     summary: 'Clean, sieved coriander with a fresh, citrusy aroma.',
     forms: 'Whole seed, powder',
-    packing: SACKS,
     bowl: 'bowl-coriander',
     bowlAlt: 'Bowl of whole coriander seeds',
   },
@@ -48,7 +42,6 @@ export const PRODUCTS: readonly Product[] = [
     name: 'Lahsun Chutney',
     summary: 'A Rajasthani speciality with bold garlic flavour.',
     forms: 'Ready to serve',
-    packing: 'Agreed with you for each order',
     bowl: 'bowl-garlic-chutney',
     bowlAlt: 'Bowl of lahsun chutney',
   },
