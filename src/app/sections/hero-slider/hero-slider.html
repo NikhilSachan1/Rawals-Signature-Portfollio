@@ -11,7 +11,7 @@
       @if (i === 0 || ready()) {
         <img class="texture" [src]="'images/' + slide.texture + '-800.webp'" alt="" />
       }
-      <p class="word" aria-hidden="true">{{ slide.word }}</p>
+      <p class="word" [class.long]="slide.word.includes(' ')" aria-hidden="true">{{ slide.word }}</p>
       @if (i === 0 || ready()) {
         <img class="bowl" [src]="'images/' + slide.bowl + '.webp'" [alt]="slide.bowlAlt" width="900" height="900" [attr.fetchpriority]="i === 0 ? 'high' : null" />
       }

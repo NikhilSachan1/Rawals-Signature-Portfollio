@@ -50,11 +50,11 @@ export const PRODUCTS: readonly Product[] = [
   {
     id: 'garlic-chutney',
     name: 'Garlic Chutney',
-    localName: 'Marwadi Lahsun Chutney',
+    localName: 'Lahsun Chutney',
     summary: 'A Rajasthani speciality with bold garlic flavour.',
     forms: 'Ready to serve',
     packing: 'Agreed with you for each order',
     bowl: 'bowl-garlic-chutney',
-    bowlAlt: 'Bowl of red garlic chutney',
+    bowlAlt: 'Bowl of lahsun chutney',
   },
 ];

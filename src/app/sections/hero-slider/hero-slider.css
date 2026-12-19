@@ -1,6 +1,6 @@
 /* The header is transparent and lies over the hero. */
 :host { display: block; margin-top: calc(-1 * var(--header-h)); }
-section { --c: #b3151c; --d: #4a0509; --word: min(17vw, 340px); --bowl: min(38vw, 100svh - var(--header-h) - 64px, 760px); position: relative; height: max(100svh, 400px); max-height: 1000px; overflow: clip; background: var(--c); color: #fff6e6; transition: background-color 1s; }
+section { --c: #b3151c; --d: #4a0509; --word: min(14vw, 270px); --bowl: min(38vw, 100svh - var(--header-h) - 64px, 760px); position: relative; height: max(100svh, 400px); max-height: 1000px; overflow: clip; background: var(--c); color: #fff6e6; transition: background-color .35s; }
 .turmeric { --c: #d98200; --d: #7a3a00; }
 .coriander { --c: #75802a; --d: #333a0c; }
 .garlic-chutney { --c: #7c1016; --d: #2d0407; }
@@ -8,12 +8,14 @@ section::before { content: ''; position: absolute; inset: 0; z-index: 1; backgro
 
 /* The name and the whole bowl stand side by side, centred below the header. */
 .slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 4vw; padding-top: var(--header-h); }
-.texture { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; filter: grayscale(1) contrast(1.2); opacity: 0; transition: opacity 1s; }
+.texture { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; filter: grayscale(1) contrast(1.2); opacity: 0; transition: opacity .35s; }
 .active .texture { opacity: .5; }
-.word { position: relative; z-index: 2; margin: 0; font: 400 var(--word)/1.1 var(--display); text-align: center; text-transform: uppercase; opacity: 0; transform: translateY(60px); transition: opacity .6s var(--ease), transform .8s var(--ease); }
+.word { position: relative; z-index: 2; margin: 0; font: 400 var(--word)/1.1 var(--display); text-align: center; text-transform: uppercase; opacity: 0; transform: translateY(60px); transition: opacity .25s var(--ease), transform .35s var(--ease); }
 .active .word { opacity: 1; transform: none; }
+/* A name of several words: one word per line beside the bowl. */
+.word.long { width: min-content; font-size: min(11.5vw, 26svh, 225px); line-height: 1.04; }
 /* Bowl seen from above. It rolls in. */
-.bowl { position: relative; z-index: 3; flex: none; width: var(--bowl); height: var(--bowl); border-radius: 50%; box-shadow: 0 0 40px rgb(20 0 0 / .45); opacity: 0; transform: translateY(35%) rotate(-70deg); transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
+.bowl { position: relative; z-index: 3; flex: none; width: var(--bowl); height: var(--bowl); border-radius: 50%; box-shadow: 0 0 40px rgb(20 0 0 / .45); opacity: 0; transform: translateY(35%) rotate(-70deg); transition: opacity .25s var(--ease), transform .45s var(--ease); }
 .active .bowl { opacity: 1; transform: none; }
 
 /* For search engines and screen readers only. */
@@ -21,6 +23,7 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 
 /* Upright screens: the name above, the whole bowl below. */
 @media (max-width: 860px) and (orientation: portrait) {
-  section { --word: 33vw; --bowl: min(84vw, 62svh); height: calc(var(--header-h) + var(--word) * 1.1 + var(--bowl) + 64px); max-height: none; }
+  section { --word: 27vw; --bowl: min(84vw, 62svh); height: calc(var(--header-h) + var(--word) * 1.1 + var(--bowl) + 64px); max-height: none; }
   .slide { flex-direction: column; justify-content: flex-start; gap: 12px; padding-top: calc(var(--header-h) + 12px); }
+  .word.long { height: calc(var(--word) * 1.1); font-size: 13vw; line-height: 1.13; }
 }

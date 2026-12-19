@@ -1,7 +1,7 @@
 import { Component, DestroyRef, afterNextRender, inject, signal } from '@angular/core';
 import { PRODUCTS, ProductId } from '../../core/products';
 
-const SLIDE_MS = 6000;
+const SLIDE_MS = 1000;
 const SWIPE_PX = 45;
 
 /** Big word behind the bowl and background photo of each slide. Colours are in the CSS. */
@@ -9,7 +9,7 @@ const STAGE: Record<ProductId, { word: string; texture: string }> = {
   'red-chilli': { word: 'Chilli', texture: 'chilli-texture' },
   turmeric: { word: 'Haldi', texture: 'turmeric-fingers' },
   coriander: { word: 'Dhania', texture: 'coriander' },
-  'garlic-chutney': { word: 'Lahsun', texture: 'garlic-chutney' },
+  'garlic-chutney': { word: 'Lahsun Chutney', texture: 'garlic-chutney' },
 };
 
 @Component({
