@@ -1,4 +1,4 @@
-section { padding-block: clamp(52px, 5.5vw, 84px); }
+section { padding-block: clamp(8px, 1vw, 16px) clamp(52px, 5.5vw, 84px); }
 .container { display: grid; grid-template-columns: .75fr 1fr; align-items: center; gap: 28px clamp(40px, 6vw, 90px); }
 h2 { font-size: clamp(1.35rem, 1.9vw, 1.75rem); color: var(--ink); }
 .tagline { margin-top: 10px; font: 400 min(4vw, 3.6rem)/1.08 var(--display); white-space: nowrap; text-transform: uppercase; color: var(--brand); }

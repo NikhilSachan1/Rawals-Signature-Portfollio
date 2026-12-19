@@ -1,4 +1,4 @@
-section { padding-top: clamp(20px, 2.5vw, 36px); text-align: center; }
+section { padding-top: clamp(52px, 5.5vw, 84px); text-align: center; }
 h2 { margin-bottom: 14px; font-size: clamp(2.9rem, 5.6vw, 5rem); color: var(--brand); }
 .intro { max-width: 600px; margin-inline: auto; font-size: 1.1875rem; }
 

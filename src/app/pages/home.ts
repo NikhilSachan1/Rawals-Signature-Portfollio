@@ -11,9 +11,9 @@ import { WhyChoose } from '../sections/why-choose/why-choose';
   imports: [HeroSlider, AboutUs, ProductGrid, WhyChoose, ContactUs],
   template: `
     <app-hero-slider />
-    <app-about-us id="about-us" />
     <app-product-grid id="products" />
     <app-why-choose id="why-choose" />
+    <app-about-us id="about-us" />
     <app-contact-us id="contact-us" />
   `,
   styles: `[id] { display: block; scroll-margin-top: var(--header-h); }`,

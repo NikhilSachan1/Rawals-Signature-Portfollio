@@ -16,9 +16,9 @@ export type NavItem = { label: string; path: string; section?: never } | { label
 /** "path" items are pages, "section" items scroll to a section of the home page. */
 export const NAV_ITEMS: readonly NavItem[] = [
   { label: 'Home', path: '/' },
-  { label: 'About Us', section: 'about-us' },
   { label: 'Products', section: 'products' },
   { label: 'Why Choose F2Y', section: 'why-choose' },
+  { label: 'About Us', section: 'about-us' },
   { label: 'Contact Us', section: 'contact-us' },
 ];
 
