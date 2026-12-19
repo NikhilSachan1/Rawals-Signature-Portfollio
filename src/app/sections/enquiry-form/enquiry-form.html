@@ -1,0 +1,64 @@
+<form #formElement novalidate [formGroup]="form" (ngSubmit)="submit(formElement)">
+  <fieldset>
+    <legend>What do you need?</legend>
+    <div class="options">
+      @for (product of products; track product.id) {
+        <label class="option">
+          <input type="checkbox" [checked]="selected().has(product.id)" (change)="toggle(product.id)" />
+          {{ product.name }}
+        </label>
+      }
+    </div>
+    @if (submitted() && !selected().size) {
+      <p class="error" role="alert">Choose at least one product.</p>
+    }
+  </fieldset>
+
+  <div class="row">
+    <label>
+      Approximate quantity
+      <input type="number" min="1" inputmode="numeric" formControlName="quantity" [attr.aria-invalid]="invalid('quantity')" />
+      @if (invalid('quantity')) {
+        <span class="error" role="alert">Enter a quantity of 1 or more.</span>
+      }
+    </label>
+    <label>
+      Unit
+      <select formControlName="unit">
+        <option>Kg</option>
+        <option>Quintal</option>
+        <option>Tonne</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="row">
+    <label>
+      Your name
+      <input type="text" autocomplete="name" formControlName="name" [attr.aria-invalid]="invalid('name')" />
+      @if (invalid('name')) {
+        <span class="error" role="alert">Enter your name.</span>
+      }
+    </label>
+    <label>
+      City
+      <input type="text" autocomplete="address-level2" formControlName="city" [attr.aria-invalid]="invalid('city')" />
+      @if (invalid('city')) {
+        <span class="error" role="alert">Enter your city.</span>
+      }
+    </label>
+  </div>
+
+  <label>
+    Business name (optional)
+    <input type="text" autocomplete="organization" formControlName="business" />
+  </label>
+
+  <label>
+    Anything else? (optional)
+    <textarea rows="3" placeholder="Whole or powder, grade, packing, delivery date" formControlName="note"></textarea>
+  </label>
+
+  <button class="btn btn--wa" type="submit"><app-icon name="whatsapp" />Send on WhatsApp</button>
+  <p class="hint">This opens WhatsApp with your details filled in. Nothing is stored on this website.</p>
+</form>

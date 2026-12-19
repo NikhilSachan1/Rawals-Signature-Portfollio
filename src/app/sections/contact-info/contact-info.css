@@ -1,0 +1,23 @@
+h2 { font-family: inherit; font-weight: 600; letter-spacing: -.02em; text-transform: none; }
+:host { display: block; padding: 30px; background: var(--tint); border-radius: 22px; }
+h2 { font-size: 1.6rem; }
+ul { margin-top: 12px; }
+li { display: flex; align-items: center; gap: 18px; padding-block: 17px; line-height: 1.4; }
+li + li { border-top: 1px solid var(--line); }
+app-icon { color: var(--brand); --icon: 26px; }
+a { display: block; font-size: 1.125rem; font-weight: 650; color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
+a:hover { color: var(--brand); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Two columns, used on the home page. */
+:host(.compact) { padding: 14px 28px; }
+:host(.compact) ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; margin: 0; }
+:host(.compact) li { gap: 14px; padding-block: 13px; font-size: 1rem; }
+:host(.compact) li:nth-child(2) { border-top: 0; }
+:host(.compact) li:last-child { grid-column: 1 / -1; }
+:host(.compact) a { font-size: 1.0625rem; }
+@media (max-width: 560px) {
+  :host(.compact) { padding: 8px 20px; }
+  :host(.compact) ul { grid-template-columns: minmax(0, 1fr); }
+  :host(.compact) li { padding-block: 11px; }
+  :host(.compact) li:nth-child(2) { border-top: 1px solid var(--line); }
+}

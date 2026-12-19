@@ -1,0 +1,11 @@
+@if (heading()) {
+  <h2>{{ heading() }}</h2>
+}
+<ul>
+  @for (channel of channels; track channel.label) {
+    <li>
+      <app-icon [name]="channel.icon" />
+      <span>{{ channel.label }}<a [href]="channel.href" [attr.target]="channel.href.startsWith('http') ? '_blank' : null" rel="noopener">{{ channel.value }}</a></span>
+    </li>
+  }
+</ul>

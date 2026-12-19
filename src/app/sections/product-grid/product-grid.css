@@ -1,0 +1,41 @@
+/* Dark maroon stage with a soft glow behind the bowls. */
+section { background: radial-gradient(60% 55% at 50% 48%, #6d1015, transparent), #2c0508; color: #f0d9c6; text-align: center; }
+h2 { margin-bottom: 14px; font-size: clamp(2.9rem, 5.6vw, 5rem); color: var(--gold); }
+.intro { max-width: 600px; margin-inline: auto; font-size: 1.1875rem; }
+
+/* Four equal cards. --up is how far each bowl rises above its card. */
+ul { --up: 92px; display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--up) + 34px) 22px; margin-top: calc(var(--up) + 44px); }
+li { display: flex; flex-direction: column; align-items: center; padding: 0 22px 26px; border-radius: 24px; background: #430a0e; box-shadow: inset 0 0 0 1px rgb(244 179 44 / .38); transition: background-color .35s, color .35s; }
+img { width: min(236px, 100%); height: auto; margin: calc(-1 * var(--up)) 0 24px; border-radius: 50%; box-shadow: 0 20px 34px rgb(10 0 0 / .55); transition: transform .9s var(--ease); }
+h3 { font: 400 1.9rem/1.15 var(--display); text-transform: uppercase; color: #fff6e6; transition: color .35s; }
+.local { margin: 4px 0 10px; font-weight: 600; color: var(--gold); transition: color .35s; }
+.summary { margin-bottom: 16px; font-size: 1.0625rem; line-height: 1.5; }
+.supply { width: 100%; margin: auto 0 18px; padding-top: 14px; border-top: 1px solid rgb(244 179 44 / .3); font-size: 1rem; font-weight: 600; line-height: 1.5; color: #fff6e6; transition: color .35s; }
+.btn { width: 100%; background: none; box-shadow: inset 0 0 0 1.5px var(--gold); color: var(--gold); }
+
+/* On hover each card takes the colour of its spice. */
+li { --hover: #b3151c; --on: #fff; --accent: #ffd166; --line-on: rgb(255 255 255 / .32); }
+.turmeric { --hover: #f4b423; --on: #3a1500; --accent: #7a1710; --line-on: rgb(58 21 0 / .28); }
+.coriander { --hover: #656e22; --accent: #ffe08a; }
+.garlic-chutney { --hover: #b5461a; --accent: #ffe3b0; }
+@media (hover: hover) {
+  li:hover { background: var(--hover); color: var(--on); }
+  li:hover img { transform: translateY(-8px) rotate(14deg); }
+  li:hover h3 { color: var(--on); }
+  li:hover .supply { border-color: var(--line-on); color: var(--on); }
+  li:hover .local { color: var(--accent); }
+  li:hover .btn { background: #fff6e6; box-shadow: none; color: var(--brand-dark); }
+  li.turmeric:hover .btn { background: #4a0c10; color: #fff; }
+}
+
+@media (max-width: 1060px) { ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+  ul { --up: 56px; gap: calc(var(--up) + 22px) 12px; margin-top: calc(var(--up) + 26px); }
+  li { padding: 0 12px 14px; border-radius: 18px; }
+  img { width: 132px; margin-bottom: 16px; }
+  h3 { font-size: 1.45rem; }
+  .local { margin-bottom: 8px; font-size: 1rem; line-height: 1.35; }
+  .supply { margin-bottom: 14px; font-size: .9375rem; }
+  .summary { margin-bottom: 14px; font-size: 1rem; line-height: 1.42; }
+  .btn { padding-inline: 8px; }
+}

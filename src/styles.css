@@ -1,0 +1,93 @@
+@import '@fontsource-variable/outfit/index.css';
+@import '@fontsource/anton/latin-400.css';
+
+:root {
+  --brand: #8f1218;
+  --brand-dark: #6d0b10;
+  --deep: #4a0c10;
+  --gold: #f4b32c;
+  --ink: #2b1512;
+  --text: #5c4b46;
+  --line: #e9dccd;
+  --tint: #f8ead4;
+  --cream: #fffaf1;
+  --wa: #0b7a43;
+  --display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --radius: 12px;
+  --radius-lg: 28px;
+  --header-h: 84px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+/* Slim maroon scrollbar. Firefox has no ::-webkit-scrollbar, so it gets the standard properties. */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f3dfbf; }
+::-webkit-scrollbar-thumb { border-radius: 6px; background: var(--brand); }
+::-webkit-scrollbar-thumb:hover { background: var(--deep); }
+@supports not selector(::-webkit-scrollbar) {
+  html { scrollbar-width: thin; scrollbar-color: var(--brand) #f3dfbf; }
+}
+
+body {
+  margin: 0;
+  font: 400 1.125rem/1.6 'Outfit Variable', system-ui, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+p, h1, h2, h3, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+
+h1, h2, h3 { color: var(--ink); text-wrap: balance; }
+h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.1; text-transform: uppercase; }
+h1 { font-size: clamp(2.25rem, 4.4vw, 3.5rem); }
+h2 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); }
+h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.3; }
+
+:focus-visible { outline: 3px solid #e0a100; outline-offset: 3px; }
+
+.container { width: min(1240px, 100% - 40px); margin-inline: auto; }
+.section { padding-block: clamp(60px, 7.5vw, 100px); }
+.section--tint { background: var(--tint); }
+.section--dark { background: var(--deep); color: #f0dccb; }
+.section--dark :is(h2, h3) { color: #fff; }
+
+.btn--gold { background: var(--gold); color: var(--ink); }
+.btn--gold:hover { background: #ffc754; }
+.btn--ghost { background: none; color: #fff; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .65); }
+.btn--ghost:hover { background: #fff; color: var(--ink); }
+
+/* Heading on the left, supporting text on the right. */
+.section-head { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 14px 64px; margin-bottom: clamp(30px, 4vw, 48px); }
+.section-head p { font-size: 1.125rem; }
+@media (max-width: 800px) { .section-head { grid-template-columns: 1fr; } }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 50px; padding: 12px 26px;
+  border: 0; border-radius: var(--radius);
+  font-family: inherit; font-size: 1rem; font-weight: 650; line-height: 1.2;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .2s, color .2s, box-shadow .2s;
+}
+.btn--brand { background: var(--brand); color: #fff; }
+.btn--brand:hover { background: var(--brand-dark); }
+.btn--wa { background: var(--wa); color: #fff; }
+.btn--wa:hover { background: #086236; }
+
+
+/* Set by the appReveal directive. */
+.reveal { opacity: 0; transform: translateY(22px); }
+.reveal.is-visible { opacity: 1; transform: none; transition: opacity .7s var(--ease), transform .7s var(--ease); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
