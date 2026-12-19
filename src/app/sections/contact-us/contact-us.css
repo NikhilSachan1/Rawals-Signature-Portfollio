@@ -1,5 +1,3 @@
 section { padding-block: clamp(8px, 1vw, 16px) clamp(52px, 5.5vw, 84px); text-align: center; }
 h2 { font-size: clamp(2.9rem, 5.6vw, 5rem); color: var(--brand); }
-p { max-width: 620px; margin: 10px auto 24px; font-size: 1.25rem; line-height: 1.5; text-wrap: balance; }
-.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-app-contact-info { margin-top: clamp(32px, 3.5vw, 46px); background: #fff; box-shadow: inset 0 0 0 1px var(--line), 0 14px 34px rgb(74 12 16 / .07); }
+app-contact-info { margin-top: clamp(24px, 2.6vw, 36px); background: #fff; box-shadow: inset 0 0 0 1px var(--line), 0 14px 34px rgb(74 12 16 / .07); }
